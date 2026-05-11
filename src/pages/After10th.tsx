@@ -60,7 +60,7 @@ export default function After10th() {
         "Best for students scoring 75%+ in Maths/Science"
       ],
       videoTitle: "science stream after 10th in Kannada",
-      youtubeId: "aqz-KE-bpKQ"
+      youtubeId: "7YKcYDk-dDU"
     },
     {
       title: "Commerce Stream (PUC / 11-12)",
@@ -75,7 +75,7 @@ export default function After10th() {
         "Good for students interested in business, finance, and numbers"
       ],
       videoTitle: "commerce stream after 10th explained",
-      youtubeId: "aqz-KE-bpKQ"
+      youtubeId: "_pM0w633NHM"
     },
     {
       title: "Arts / Humanities (PUC / 11-12)",
@@ -90,7 +90,7 @@ export default function After10th() {
         "Great for creative thinkers and writers"
       ],
       videoTitle: "arts stream scope and jobs",
-      youtubeId: "aqz-KE-bpKQ"
+      youtubeId: "8B36UnHQNBo"
     },
     {
       title: "ITI (Industrial Training Institute)",
@@ -105,7 +105,7 @@ export default function After10th() {
         "High demand in manufacturing and industries"
       ],
       videoTitle: "ITI courses after 10th",
-      youtubeId: "aqz-KE-bpKQ"
+      youtubeId: "mRCUzu9iS3k"
     },
     {
       title: "Polytechnic Diploma",
@@ -120,7 +120,7 @@ export default function After10th() {
         "Practical engineering skills"
       ],
       videoTitle: "polytechnic vs puc after 10th",
-      youtubeId: "aqz-KE-bpKQ"
+      youtubeId: "SFucHXpcpQw"
     },
     {
       title: "Military / NDA / Navy",
@@ -135,7 +135,7 @@ export default function After10th() {
         "Rigorous physical and medical standards"
       ],
       videoTitle: "how to join NDA after 10th",
-      youtubeId: "aqz-KE-bpKQ"
+      youtubeId: "l8UmzDyJUDs"
     },
     {
       title: "Short-term Skill Courses",
@@ -150,7 +150,7 @@ export default function After10th() {
         "Government sponsored free courses available under PMKVY"
       ],
       videoTitle: "pmkvy free courses after 10th",
-      youtubeId: "aqz-KE-bpKQ"
+      youtubeId: "VgUWj6uJ9AM"
     }
   ];
 
